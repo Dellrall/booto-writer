@@ -16,7 +16,7 @@ sha2 = "0.11.1"
 ureq = "3.5.1"
 
 [target.'cfg(unix)'.dependencies]
-rpassword = "7.5.4"
+rpassword = "8.0.0"
 
 [profile.release]
 lto = true
